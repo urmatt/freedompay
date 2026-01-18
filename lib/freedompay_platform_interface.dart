@@ -26,4 +26,27 @@ abstract class FreedompayPlatform extends PlatformInterface {
   Future<String?> getPlatformVersion() {
     throw UnimplementedError('platformVersion() has not been implemented.');
   }
+
+  Future<void> initialize({
+    required String merchantId,
+    required String secretKey,
+    required String region,
+  }) {
+    throw UnimplementedError('initialize() has not been implemented.');
+  }
+
+  Future<Map<String, dynamic>?> createPayment({
+    required double amount,
+    required String currency,
+    required String orderId,
+    String? description,
+    String? userId,
+    Map<String, dynamic>? options,
+  }) {
+    throw UnimplementedError('createPayment() has not been implemented.');
+  }
+
+  Future<String?> getPaymentStatus(String paymentId) {
+    throw UnimplementedError('getPaymentStatus() has not been implemented.');
+  }
 }

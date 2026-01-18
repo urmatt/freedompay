@@ -7,9 +7,34 @@ import 'package:plugin_platform_interface/plugin_platform_interface.dart';
 class MockFreedompayPlatform
     with MockPlatformInterfaceMixin
     implements FreedompayPlatform {
-
   @override
   Future<String?> getPlatformVersion() => Future.value('42');
+
+  @override
+  Future<void> initialize({
+    required String merchantId,
+    required String secretKey,
+    required String region,
+  }) {
+    return Future.value();
+  }
+
+  @override
+  Future<Map<String, dynamic>?> createPayment({
+    required double amount,
+    required String currency,
+    required String orderId,
+    String? description,
+    String? userId,
+    Map<String, dynamic>? options,
+  }) async {
+    return {"status": "SUCCESS", "paymentId": "mock_id"};
+  }
+
+  @override
+  Future<String?> getPaymentStatus(String paymentId) {
+    return Future.value('SUCCESS');
+  }
 }
 
 void main() {

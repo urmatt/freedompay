@@ -1,11 +1,11 @@
 name: freedompay
-description: "A new Flutter plugin project."
+description: "Flutter plugin for FreedomPay"
 version: 0.0.1
-homepage:
+homepage: https://github.com/urmatt/freedompay
 
 environment:
   sdk: ^3.10.4
-  flutter: '>=3.3.0'
+  flutter: ">=3.3.0"
 
 dependencies:
   flutter:
